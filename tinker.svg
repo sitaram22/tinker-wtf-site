@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204 159" fill="none" stroke="#17191e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+ <title>Tinker, a globe balancing a cursor</title>
+ <path stroke-width="2.3" d="M9 141q14-2 40 0m60 7q34 2 50-1M18 146l16 1m-7-77-14 1m16 7-20 5m22 2-8 4"/>
+ <path stroke-width="6.4" d="M77 100q-10 23-37 22m61-22q-1 21 27 32"/>
+ <path fill="#17191e" d="M51 124q-6 11-13 12c-9-2-24-23-17-32q8-8 19 12l10 1zM118 130q2-11 11-9l6 6c15-7 31-1 26 11l-38 6q-8-3-5-14z"/>
+ <path stroke="white" stroke-width="2.1" d="M22 110q4 14 17 22m84 8 35-5m-16-7 4-1m-114-14-3-4"/>
+ <path stroke-width="4.5" d="M54 59C10 65 22 103 48 93M122 69q16 33 39 4"/>
+ <path fill="white" d="M42 97c-11-3-8-16-2-18l7 1c5-8 12-2 8 3 10 2 3 18-6 18-4 0-9-1-7-4Z"/>
+ <path d="m44 94 3-4m3 7 3-5" stroke-width="2"/>
+ <g transform="rotate(-12 90 63)">
+ <path fill="#fff" d="M139 64c0 29-22 49-50 49-29 0-51-21-51-51C38 32 59 13 90 13c28 0 49 23 49 51Z"/>
+ <g stroke-width="2.5">
+ <path d="M91 14C49 20 48 100 88 112M88 14q-26 47-5 97M85 14c16-1 24 12 28 21m-5 56q-5 16-19 21"/>
+ <path d="M50 30c16 12 58 11 76 0M39 58q19 7 43 6m-37 20c9 6 26 9 43 9m32-6 13-5"/>
+ </g>
+ <path stroke-width="3" d="M89 75q12 23 32-3m-3-1 6 2"/>
+ <path stroke="#17191e" stroke-width="6" d="M95 53l-1 10m19-11-1 10"/>
+ </g>
+ <path fill="#fff" d="M150 79q-6-3-3-12c1-9 5-11 8-5 4 8 8 6 18 1q7-3 7 2c8-2 8 5 1 9-6 7-18 9-23 6q-4 6-8-1Z"/>
+ <path stroke-width="2.2" d="M180 65l-10 6m9 3-5 2m-14-8 4 5"/>
+ <path fill="#3055f5" stroke="#3055f5" d="m150 14 35 18-16 4-7 15z"/>
+ <path stroke="#3055f5" stroke-width="3.3" d="m134 11-7-4m10 15-7 2m19-18 1-3"/>
+</svg>
